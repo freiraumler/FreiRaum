@@ -1,21 +1,46 @@
-# Terminbuchungs-Webseite
+# FreiRaum
 
-Dies ist eine einfache, leichtgewichtige Webseite zur Online-Terminbuchung. Sie integriert das [Timify](https://www.timify.com/) Buchungs-Widget nahtlos über einen Button.
+**Lern- und Projekträume für Studierende in Bern und Zürich. Von Studierenden für Studierende.**
+
+FreiRaum ist eine studentische Initiative: Studierende aller Schweizer Hochschulen sollen
+stundenweise einen ruhigen Raum zum Lernen oder für Gruppenarbeiten buchen können.
+Die Buchungen laufen über das [Timify](https://www.timify.com/) Buchungs-Widget.
 
 ## 🌐 Live-Ansicht
-Die Webseite wird automatisch über GitHub Pages gehostet und ist hier erreichbar:
-👉 **[DEIN-LINK-HIER, z. B. https://dein-benutzername.github.io/dein-repo/]**
+Die Website wird über GitHub Pages gehostet:
+👉 **https://gllswn.github.io/FreiRaum/**
 
-## ⚙️ Funktionen
-* **Responsive Design:** Sieht auf Smartphones, Tablets und Desktop-Computern gut aus.
-* **Timify Integration:** Das Buchungs-Widget wird sicher geladen und öffnet sich direkt auf der Seite.
-* **Schnelle Ladezeit:** Das externe Skript wird asynchron (`async`) geladen, damit die Webseite nicht blockiert wird.
+## 📁 Aufbau
+
+| Datei | Inhalt |
+|---|---|
+| `index.html` | Startseite: Hero, Problem, Ablauf, Standorte und Räume, FAQ, Über uns |
+| `styles.css` | Gesamtes Design. Farben stehen ganz oben unter `:root` |
+| `script.js` | Stadt-Filter bei den Räumen und Tastaturbedienung der Buchungs-Buttons |
+| `impressum.html` | Impressum (Vorlage, muss noch ausgefüllt werden) |
+| `datenschutz.html` | Datenschutzerklärung (Vorlage, muss noch geprüft werden) |
+| `favicon.svg` | Logo-Icon für den Browser-Tab |
+
+Die Seite ist bewusst reines HTML/CSS ohne Build-Schritt: Jede Änderung auf `main` ist nach 1–2 Minuten live.
 
 ## 🛠️ Anpassungen vornehmen
-Die gesamte Webseite befindet sich in der Datei `index.html`. 
-1. Klicke auf die Datei `index.html` hier in GitHub.
-2. Klicke oben rechts auf das kleine **Stift-Symbol** (Edit this file).
-3. Du kannst Texte (wie "Willkommen auf unserer Webseite") oder Farben im `<style>`-Bereich direkt anpassen.
-4. Klicke oben rechts auf **Commit changes**, um zu speichern.
 
-*Hinweis: Nachdem du Änderungen gespeichert hast, dauert es meist 1-2 Minuten, bis GitHub Pages die Live-Webseite im Hintergrund aktualisiert hat.*
+### Einen Raum hinzufügen
+1. In `index.html` nach `room-card` suchen.
+2. Einen ganzen `<article class="room-card"> … </article>`-Block kopieren und darunter einfügen.
+3. Name, Personenzahl, Beschreibung und Ausstattung anpassen.
+
+### Einen Standort hinzufügen
+1. In `index.html` einen ganzen `<div class="location" …> … </div>`-Block kopieren.
+2. `data-city` auf `bern` oder `zuerich` setzen (für den Filter), Name, Adresse und Öffnungszeiten anpassen.
+3. Für eine neue Stadt zusätzlich einen Filter-Button in `<div class="filter">` ergänzen.
+
+### Farben ändern
+In `styles.css` ganz oben die Variablen unter `:root` anpassen, z. B. `--color-accent`.
+
+## ✅ Offene Punkte
+- [ ] Echte Räume und Standorte eintragen (aktuell sind es Beispiel-Räume)
+- [ ] In Timify jeden Raum als eigene Ressource anlegen und pro Button verknüpfen
+- [ ] Echte Kontakt-E-Mail eintragen (aktuell `kontakt@example.ch`)
+- [ ] Impressum und Datenschutz ausfüllen bzw. prüfen lassen
+- [ ] Regeln im FAQ (max. Buchungsdauer, No-Shows, Kosten) im Team bestätigen
