@@ -6,11 +6,11 @@ FreiRaum ist eine studentische Initiative: Studierende aller Schweizer Hochschul
 stundenweise einen ruhigen Raum zum Lernen oder für Gruppenarbeiten buchen können.
 Die Buchungen laufen über das [Timify](https://www.timify.com/) Buchungs-Widget.
 
-## 🌐 Live-Ansicht
+## Live-Ansicht
 Die Website wird über GitHub Pages gehostet:
-👉 **https://freiraum.oneandahalfghosts.ch**
+**https://freiraum.oneandahalfghosts.ch**
 
-## 📁 Aufbau
+## Aufbau
 
 | Datei | Inhalt |
 |---|---|
@@ -23,7 +23,7 @@ Die Website wird über GitHub Pages gehostet:
 
 Die Seite ist bewusst reines HTML/CSS ohne Build-Schritt: Jede Änderung auf `main` ist nach 1–2 Minuten live.
 
-## 🛠️ Anpassungen vornehmen
+## Anpassungen vornehmen
 
 ### Einen Raum hinzufügen
 1. In `index.html` nach `room-card` suchen.
@@ -38,7 +38,7 @@ Die Seite ist bewusst reines HTML/CSS ohne Build-Schritt: Jede Änderung auf `ma
 ### Farben ändern
 In `styles.css` ganz oben die Variablen unter `:root` anpassen, z. B. `--color-accent`.
 
-## 📝 Interessensliste (Mitmachen) einrichten
+## Interessensliste (Mitmachen) einrichten
 
 Der Bereich «Mitmachen» bettet ein [Tally](https://tally.so)-Formular ein (gratis, unbegrenzte Antworten).
 
@@ -56,7 +56,7 @@ Der Bereich «Mitmachen» bettet ein [Tally](https://tally.so)-Formular ein (gra
 
 **Zähler:** In `script.js` die Werte `anmeldungen` und `hochschulen` von Zeit zu Zeit aus Tally abschreiben. Der Zähler erscheint auf der Seite erst ab 50 Anmeldungen.
 
-## ✅ Offene Punkte
+## Offene Punkte
 - [ ] Echte Räume und Standorte eintragen (aktuell sind es Beispiel-Räume)
 - [ ] In Timify jeden Raum als eigene Ressource anlegen und pro Button verknüpfen
 - [ ] Tally-Formular erstellen und ID in `script.js` eintragen
