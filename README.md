@@ -8,7 +8,7 @@ Die Buchungen laufen über das [Timify](https://www.timify.com/) Buchungs-Widget
 
 ## 🌐 Live-Ansicht
 Die Website wird über GitHub Pages gehostet:
-👉 **https://gllswn.github.io/FreiRaum/**
+👉 **https://freiraumler.github.io/FreiRaum/ (bis die eigene Domain eingerichtet ist)**
 
 ## 📁 Aufbau
 
