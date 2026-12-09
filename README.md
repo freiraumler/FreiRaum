@@ -2,64 +2,50 @@
 
 **Lern- und Projekträume für Studierende in Bern und Zürich. Von Studierenden für Studierende.**
 
-FreiRaum ist eine studentische Initiative: Studierende aller Schweizer Hochschulen sollen
-stundenweise einen ruhigen Raum zum Lernen oder für Gruppenarbeiten buchen können.
-Die Buchungen laufen über das [Timify](https://www.timify.com/) Buchungs-Widget.
+Website: [freiraum.oneandahalfghosts.ch](https://freiraum.oneandahalfghosts.ch)
 
-## Live-Ansicht
-Die Website wird über GitHub Pages gehostet:
-**https://freiraum.oneandahalfghosts.ch**
+## Das Problem
 
-## Aufbau
+An Schweizer Hochschulen fehlt Platz zum konzentrierten Arbeiten, besonders in der Prüfungsphase.
+Bibliotheken sind früh am Morgen voll, Gruppenräume sind schnell ausgebucht, und nicht alle
+Studierenden haben zuhause einen ruhigen Ort zum Lernen.
 
-| Datei | Inhalt |
+## Die Lösung
+
+FreiRaum stellt Studierenden aller Schweizer Hochschulen Lern- und Projekträume zur Verfügung,
+die sie stundenweise online buchen können.
+
+- **Für alle Hochschulen:** Universitäten, ETH, Fachhochschulen und Pädagogische Hochschulen
+- **Stundenweise:** 1 bis 4 Stunden, für allein oder in Gruppen bis 8 Personen
+- **Einfach:** Raum wählen, Zeitfenster buchen, Bestätigung per E-Mail erhalten
+- **Ausgestattet:** jeder Raum mit WLAN, Strom an jedem Platz und Whiteboard
+
+## Stand
+
+FreiRaum befindet sich in der Pilotphase.
+
+| Bereich | Stand |
 |---|---|
-| `index.html` | Startseite: Hero, Problem, Ablauf, Standorte und Räume, FAQ, Über uns |
-| `styles.css` | Gesamtes Design. Farben stehen ganz oben unter `:root` |
-| `script.js` | Einstellungen (Tally-Formular, Zähler) ganz oben, dazu Menü, Stadt-Filter und Aktionsleiste |
-| `impressum.html` | Impressum (Vorlage, muss noch ausgefüllt werden) |
-| `datenschutz.html` | Datenschutzerklärung (Vorlage, muss noch geprüft werden) |
-| `favicon.svg` | Logo-Icon für den Browser-Tab |
+| Website | Fertig gebaut, für Smartphone und Computer optimiert |
+| Buchung | Funktioniert über das Buchungssystem Timify |
+| Räume | Beispielräume in Bern und Zürich; echte Standorte folgen mit Partnern |
+| Interessensliste | Bereich auf der Website vorhanden, Formular in Vorbereitung |
 
-Die Seite ist bewusst reines HTML/CSS ohne Build-Schritt: Jede Änderung auf `main` ist nach 1–2 Minuten live.
+## Wie es weitergeht
 
-## Anpassungen vornehmen
+1. **Nachfrage belegen:** Studierende tragen sich in die Interessensliste ein. Die Zahlen zeigen Hochschulen, wie gross der Bedarf ist.
+2. **Partner gewinnen:** Gespräche mit Hochschulen über Finanzierung und Räume, Start mit einem Pilot von wenigen Räumen für ein Semester.
+3. **Ausbauen:** nach einer Zusage Anmeldung mit SWITCH edu-ID, eigenes Buchungssystem und weitere Städte.
 
-### Einen Raum hinzufügen
-1. In `index.html` nach `room-card` suchen.
-2. Einen ganzen `<article class="room-card"> … </article>`-Block kopieren und darunter einfügen.
-3. Name, Personenzahl, Beschreibung und Ausstattung anpassen.
+## Für Hochschulen und Partner
 
-### Einen Standort hinzufügen
-1. In `index.html` einen ganzen `<div class="location" …> … </div>`-Block kopieren.
-2. `data-city` auf `bern` oder `zuerich` setzen (für den Filter), Name, Adresse und Öffnungszeiten anpassen.
-3. Für eine neue Stadt zusätzlich einen Filter-Button in `<div class="filter">` ergänzen.
+Wir suchen Hochschulen und Organisationen, die FreiRaum finanziell unterstützen oder Räume zur Verfügung stellen.
+Eine Zusammenarbeit entlastet Bibliotheken in der Prüfungsphase, schafft Platz für Gruppenarbeiten ohne Neubauten
+und liefert transparente Zahlen zur Nutzung.
 
-### Farben ändern
-In `styles.css` ganz oben die Variablen unter `:root` anpassen, z. B. `--color-accent`.
+Kontakt: über die [GitHub-Organisation freiraumler](https://github.com/freiraumler)
 
-## Interessensliste (Mitmachen) einrichten
+## Für das Team
 
-Der Bereich «Mitmachen» bettet ein [Tally](https://tally.so)-Formular ein (gratis, unbegrenzte Antworten).
-
-1. Auf tally.so ein Konto erstellen und ein neues Formular anlegen.
-2. Vorgeschlagene Fragen:
-   - **Hochschule** (Dropdown, Pflicht): Uni Bern, Uni Zürich, ETH Zürich, BFH, ZHAW, PH Bern, PHZH, … Andere
-   - **Studienrichtung** (Kurzantwort, optional)
-   - **In welcher Stadt würdest du FreiRaum nutzen?** (Mehrfachauswahl, Pflicht): Bern, Zürich, Basel, Luzern, St. Gallen, Andere
-   - **Wie oft würdest du einen Raum buchen?** (Einfachauswahl, Pflicht): Mehrmals pro Woche, Etwa einmal pro Woche, Ein paar Mal pro Semester, Nur in der Prüfungsphase
-   - **Wofür?** (Mehrfachauswahl, optional): Allein lernen, Gruppenarbeiten, Online-Prüfungen/Calls, Anderes
-   - **E-Mail für Neuigkeiten** (E-Mail, optional)
-   - **Einwilligung** (Checkbox, Pflicht): «Ich bin einverstanden, dass FreiRaum meine Angaben gemäss Datenschutzerklärung verwendet.»
-3. Formular veröffentlichen und die ID aus dem Link kopieren (bei `https://tally.so/r/w4Xyz9` ist es `w4Xyz9`).
-4. In `script.js` ganz oben bei `tallyFormId` eintragen.
-
-**Zähler:** In `script.js` die Werte `anmeldungen` und `hochschulen` von Zeit zu Zeit aus Tally abschreiben. Der Zähler erscheint auf der Seite erst ab 50 Anmeldungen.
-
-## Offene Punkte
-- [ ] Echte Räume und Standorte eintragen (aktuell sind es Beispiel-Räume)
-- [ ] In Timify jeden Raum als eigene Ressource anlegen und pro Button verknüpfen
-- [ ] Tally-Formular erstellen und ID in `script.js` eintragen
-- [ ] Echte Kontakt-E-Mail eintragen (aktuell `kontakt@example.ch`)
-- [ ] Impressum und Datenschutz ausfüllen bzw. prüfen lassen
-- [ ] Regeln im FAQ (max. Buchungsdauer, No-Shows, Kosten) im Team bestätigen
+Die Website besteht aus HTML, CSS und etwas JavaScript und wird über GitHub Pages veröffentlicht.
+Wie man Räume, Standorte und Texte ändert, steht in der [Anleitung](docs/anleitung.md).
